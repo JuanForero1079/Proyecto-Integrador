@@ -39,3 +39,12 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+echo "node_modules/
+.expo/
+dist/
+build/
+package-lock.json
+.DS_Store
+.env
+" > .gitignore
